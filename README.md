@@ -20,15 +20,13 @@ for a full description of the method.
 
 ## Installation
 
-To install the package, do:
+Fishash is available via
+[Bioconductor](https://bioconductor.org/packages/fishash), and can be
+installed with:
 ```{R}
-devtools::install_github("jackkamm/fishash")
-```
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
 
-Fishash will also become available in the next version of Bioconductor
-(3.24). After Bioconductor 3.24 is released (or if you are on the
-[devel](https://contributions.bioconductor.org/use-devel.html) version), you can install it with:
-```{R}
 BiocManager::install("fishash")
 ```
 
